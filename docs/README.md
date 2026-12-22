@@ -1,8 +1,20 @@
-# Documentation
+# blurz documentation
 
-- [User guide](USER_GUIDE.md): every effect, adjustment, comparison control, and export option.
-- [Development notes](DEVELOPMENT.md): architecture, state, rendering, and how to extend the application.
-- [Testing](TESTING.md): regression checks and the scope of recorded validation.
-- [Font license](PLUS_JAKARTA_SANS_OFL.txt): the SIL Open Font License for the embedded Plus Jakarta Sans fonts.
+Start with the [user guide](USER_GUIDE.md) to choose an effect, compare the result with the original and export an image.
 
-See the root [README](../README.md), [Contributing guide](../CONTRIBUTING.md), and [Changelog](../CHANGELOG.md) for project information.
+## Development
+
+- [Development notes](DEVELOPMENT.md) explain how rendering and application state work.
+- [Testing](TESTING.md) lists regression checks and their scope.
+- [Contributing](../CONTRIBUTING.md) explains how to propose a change.
+- [Changelog](../CHANGELOG.md) tracks releases.
+
+## Font license
+
+The embedded Plus Jakarta Sans fonts use the [SIL Open Font License](PLUS_JAKARTA_SANS_OFL.txt).
+
+## Support
+
+See the [project README](../README.md) or [open an issue](https://github.com/nazyurtal/blurz/issues).
+
+Maintained by [Naz Yurtal](https://github.com/nazyurtal).
