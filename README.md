@@ -17,3 +17,9 @@ Save as PNG, JPEG or WebP.
 ## Run locally
 
 Open `index.html` in a browser with WebGL enabled. See the [user guide](docs/USER_GUIDE.md) for more controls.
+
+## Support
+
+For questions or bug reports, [open an issue](https://github.com/nazyurtal/blurz/issues). Include your browser and steps to reproduce the problem. See the [contributing guide](CONTRIBUTING.md) before submitting changes.
+
+Maintained by [Naz Yurtal](https://github.com/nazyurtal).
